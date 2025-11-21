@@ -4,8 +4,8 @@ import smtplib
 from datetime import datetime
 from data_manager import DataManager
 
-my_email = "testingthsbtch@gmail.com"
-password = "gsxvjtawvosuvybs"
+my_email = os.environ.get("MY_EMAIL")
+password = os.environ.get("EMAIL_PASSWORD")
 phone_number = os.environ.get("PHONE_NUMBER")
 account_sid = os.environ.get("ACCOUNT_SID")
 auth_token = os.environ.get("AUTH_TOKEN")

@@ -1,8 +1,9 @@
 import requests
+import os
 
 SHEET_GET_ENDPOINT_USERS = "https://api.sheety.co/06f17cab647e13601e0c47373a30a364/flightDeals/users"
 SHEET_GET_ENDPOINT_PRICES = "https://api.sheety.co/06f17cab647e13601e0c47373a30a364/flightDeals/prices"
-SHEETY_PASSWORD = "Basic c2FudGlhZ29fYWx2YXJlejAyOkJhcmNlbG9uYTIwMjA="
+SHEETY_PASSWORD = os.environ.get("SHEETY_PASSWORD")
 
 class DataManager:
     def __init__(self):
